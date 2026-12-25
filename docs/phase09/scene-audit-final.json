@@ -1,0 +1,7981 @@
+{
+ "file": "blender/phase10-final.blend",
+ "blender": "5.3.0",
+ "render": {
+  "engine": "BLENDER_EEVEE",
+  "size": [
+   1672,
+   941,
+   100
+  ],
+  "fps": [
+   30,
+   1.0
+  ],
+  "frames": [
+   1,
+   150
+  ],
+  "transparent": false,
+  "motion_blur": false,
+  "filter": 0.0,
+  "compositing": true,
+  "tree": "CINE_Finish",
+  "comp": [
+   "CPU",
+   "FULL"
+  ],
+  "format": {
+   "file_format": "PNG",
+   "color_mode": "RGBA",
+   "color_depth": "16",
+   "compression": 15
+  }
+ },
+ "eevee": {
+  "taa_render_samples": 1,
+  "use_raytracing": false,
+  "use_fast_gi": true,
+  "use_shadows": true,
+  "shadow_ray_count": 1,
+  "shadow_step_count": 6,
+  "volumetric_samples": 64,
+  "use_volumetric_shadows": false,
+  "fast_gi_method": "GLOBAL_ILLUMINATION"
+ },
+ "colour": {
+  "display": "sRGB",
+  "view": "Standard",
+  "look": "None",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "curves": false
+ },
+ "camera": {
+  "name": "SKY_Camera",
+  "location": [
+   0.0,
+   0.0,
+   2.200000047683716
+  ],
+  "rotation": [
+   1.5707963705062866,
+   0.0,
+   0.0
+  ],
+  "lens": 38.60112380981445,
+  "shift": [
+   0.0,
+   0.004485645797103643
+  ],
+  "animated": false
+ },
+ "objects": [
+  {
+   "name": "PLATE_sky",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 3000.0,
+   "collections": [
+    "01_Background_Sky"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_sky"
+   ],
+   "image": null,
+   "faces": 1100
+  },
+  {
+   "name": "PLATE_mountain",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 1511.06,
+   "collections": [
+    "02_Distant_Mountains_Islands"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_mountain"
+   ],
+   "image": null,
+   "faces": 2783
+  },
+  {
+   "name": "PLATE_far_lands",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 1088.05,
+   "collections": [
+    "02_Distant_Mountains_Islands"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_far_lands"
+   ],
+   "image": null,
+   "faces": 2843
+  },
+  {
+   "name": "PLATE_castle",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 401.85,
+   "collections": [
+    "03_Central_Architecture"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_castle_ruins"
+   ],
+   "image": null,
+   "faces": 1854
+  },
+  {
+   "name": "PLATE_ruins_right",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 401.85,
+   "collections": [
+    "03_Central_Architecture"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_castle_ruins"
+   ],
+   "image": null,
+   "faces": 612
+  },
+  {
+   "name": "PLATE_ruins_near",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 49.43,
+   "collections": [
+    "03_Central_Architecture"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_ruins_near"
+   ],
+   "image": null,
+   "faces": 17069
+  },
+  {
+   "name": "PLATE_plateau",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 407.97,
+   "collections": [
+    "04_Cliffs_Terrain"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_plateau"
+   ],
+   "image": null,
+   "faces": 30184
+  },
+  {
+   "name": "PLATE_bank",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 18.61,
+   "collections": [
+    "04_Cliffs_Terrain"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_bank"
+   ],
+   "image": null,
+   "faces": 17200
+  },
+  {
+   "name": "PLATE_pool_rim",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.68,
+   "collections": [
+    "04_Cliffs_Terrain"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_pool_rim"
+   ],
+   "image": null,
+   "faces": 3471
+  },
+  {
+   "name": "PLATE_front_boulders",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.12,
+   "collections": [
+    "04_Cliffs_Terrain"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_front_boulders"
+   ],
+   "image": null,
+   "faces": 1615
+  },
+  {
+   "name": "PLATE_tree_limbs",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.42,
+   "collections": [
+    "07_Foreground_Tree"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ],
+    [
+     "WindBranches",
+     "NODES",
+     "VEG_WindBranches"
+    ]
+   ],
+   "materials": [
+    "PLATE_tree_limbs"
+   ],
+   "image": null,
+   "faces": 2811
+  },
+  {
+   "name": "PLATE_tree_leaves",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.29,
+   "collections": [
+    "07_Foreground_Tree"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ],
+    [
+     "WindBranches",
+     "NODES",
+     "VEG_WindBranches"
+    ]
+   ],
+   "materials": [
+    "PLATE_tree_leaves"
+   ],
+   "image": null,
+   "faces": 6569
+  },
+  {
+   "name": "VEG_FractalTree",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.3,
+   "collections": [
+    "07_Foreground_Tree"
+   ],
+   "mods": [
+    [
+     "WindBranches",
+     "NODES",
+     "VEG_WindBranches"
+    ],
+    [
+     "Tubes",
+     "NODES",
+     "VEG_Tubes"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "PLATE_lily_pads",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.81,
+   "collections": [
+    "08_Vegetation"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_lily_pads"
+   ],
+   "image": null,
+   "faces": 562
+  },
+  {
+   "name": "PLATE_shrub",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.55,
+   "collections": [
+    "08_Vegetation"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_shrub"
+   ],
+   "image": null,
+   "faces": 1704
+  },
+  {
+   "name": "PLATE_near_flowers",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 6.1,
+   "collections": [
+    "08_Vegetation"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_near_flowers"
+   ],
+   "image": null,
+   "faces": 3487
+  },
+  {
+   "name": "PLATE_cloud_mid",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 1302.15,
+   "collections": [
+    "09_Atmosphere"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_cloud_mid"
+   ],
+   "image": null,
+   "faces": 483
+  },
+  {
+   "name": "PLATE_cloud_sea",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 923.16,
+   "collections": [
+    "09_Atmosphere"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_cloud_sea"
+   ],
+   "image": null,
+   "faces": 9068
+  },
+  {
+   "name": "PLATE_cloud_front",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 372.65,
+   "collections": [
+    "09_Atmosphere"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PLATE_cloud_front"
+   ],
+   "image": null,
+   "faces": 5521
+  },
+  {
+   "name": "HAZE_sky_to_mountain",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 2300.0,
+   "collections": [
+    "09_Atmosphere"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 40
+  },
+  {
+   "name": "HAZE_mountain_to_islands",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 1340.0,
+   "collections": [
+    "09_Atmosphere"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 40
+  },
+  {
+   "name": "HAZE_islands_to_plateau",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 800.0,
+   "collections": [
+    "09_Atmosphere"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 40
+  },
+  {
+   "name": "SKY_Camera",
+   "type": "CAMERA",
+   "rendered": true,
+   "camera": true,
+   "y": 0.0,
+   "collections": [
+    "10_Camera_Lighting",
+    "LIGHT_RIG_Lights"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "SKY_Sun",
+   "type": "LIGHT",
+   "rendered": true,
+   "camera": false,
+   "y": 0.0,
+   "collections": [
+    "10_Camera_Lighting"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "SKY_Key",
+   "type": "LIGHT",
+   "rendered": true,
+   "camera": false,
+   "y": 0.0,
+   "collections": [
+    "10_Camera_Lighting"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "PROXY_mountain",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 1511.06,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_mountain"
+   ],
+   "image": null,
+   "faces": 2702
+  },
+  {
+   "name": "PROXY_far_lands",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 1088.05,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_far_lands"
+   ],
+   "image": null,
+   "faces": 2732
+  },
+  {
+   "name": "PROXY_plateau",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 407.97,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_plateau"
+   ],
+   "image": null,
+   "faces": 29674
+  },
+  {
+   "name": "PROXY_castle",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 401.85,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_castle_ruins"
+   ],
+   "image": null,
+   "faces": 1686
+  },
+  {
+   "name": "PROXY_ruins_right",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 401.85,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_castle_ruins"
+   ],
+   "image": null,
+   "faces": 518
+  },
+  {
+   "name": "PROXY_ruins_near",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 49.43,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_ruins_near"
+   ],
+   "image": null,
+   "faces": 16852
+  },
+  {
+   "name": "PROXY_bank",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 18.61,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_bank"
+   ],
+   "image": null,
+   "faces": 17026
+  },
+  {
+   "name": "PROXY_pool",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 10.65,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_pool"
+   ],
+   "image": null,
+   "faces": 4036
+  },
+  {
+   "name": "PROXY_lily_pads",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.81,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_lily_pads"
+   ],
+   "image": null,
+   "faces": 498
+  },
+  {
+   "name": "PROXY_pool_rim",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.68,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_pool_rim"
+   ],
+   "image": null,
+   "faces": 3207
+  },
+  {
+   "name": "PROXY_shrub",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.55,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_shrub"
+   ],
+   "image": null,
+   "faces": 1603
+  },
+  {
+   "name": "PROXY_tree_limbs",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.42,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ],
+    [
+     "WindBranches",
+     "NODES",
+     "VEG_WindBranches"
+    ]
+   ],
+   "materials": [
+    "PROXY_tree_limbs"
+   ],
+   "image": null,
+   "faces": 2404
+  },
+  {
+   "name": "PROXY_tree_leaves",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.29,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ],
+    [
+     "WindBranches",
+     "NODES",
+     "VEG_WindBranches"
+    ]
+   ],
+   "materials": [
+    "PROXY_tree_leaves"
+   ],
+   "image": null,
+   "faces": 6319
+  },
+  {
+   "name": "PROXY_front_boulders",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 8.12,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_front_boulders"
+   ],
+   "image": null,
+   "faces": 1552
+  },
+  {
+   "name": "PROXY_near_flowers",
+   "type": "MESH",
+   "rendered": false,
+   "camera": true,
+   "y": 6.1,
+   "collections": [
+    "PROXY_Light_Receivers"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "PROXY_near_flowers"
+   ],
+   "image": null,
+   "faces": 3432
+  },
+  {
+   "name": "DECAL_ruins_near_0_lichen",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 61.86,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_ruins_near_1_lichen",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 71.14,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_ruins_near_2_streak",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 56.47,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_ruins_near_3_crack",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 63.33,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_bank_0_streak",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 19.86,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_bank_1_lichen",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 17.99,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_bank_2_crack",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 18.82,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_pool_rim_0_lichen",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 13.78,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "DECAL_front_boulders_0_lichen",
+   "type": "EMPTY",
+   "rendered": true,
+   "camera": true,
+   "y": 8.36,
+   "collections": [
+    "11_Decal_Projectors"
+   ],
+   "mods": [],
+   "materials": [],
+   "image": null,
+   "faces": 0
+  },
+  {
+   "name": "PLATE_fall_left",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.83,
+   "collections": [
+    "WATERFALL_LEFT"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_fall_left"
+   ],
+   "image": null,
+   "faces": 393
+  },
+  {
+   "name": "PLATE_fall_centre",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.83,
+   "collections": [
+    "WATERFALL_CENTER"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_fall_centre"
+   ],
+   "image": null,
+   "faces": 391
+  },
+  {
+   "name": "PLATE_fall_right",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.83,
+   "collections": [
+    "WATERFALL_RIGHT"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_fall_right"
+   ],
+   "image": null,
+   "faces": 2009
+  },
+  {
+   "name": "PLATE_fall_broken",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.83,
+   "collections": [
+    "WATERFALL_BROKEN_CLIFF"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_fall_broken"
+   ],
+   "image": null,
+   "faces": 110
+  },
+  {
+   "name": "PLATE_fall_far",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 1087.51,
+   "collections": [
+    "WATERFALL_DISTANT"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_fall_far"
+   ],
+   "image": null,
+   "faces": 158
+  },
+  {
+   "name": "PLATE_cascade",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 10.49,
+   "collections": [
+    "WATERFALL_FOREGROUND"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_cascade"
+   ],
+   "image": null,
+   "faces": 209
+  },
+  {
+   "name": "PLATE_river_strip",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 407.77,
+   "collections": [
+    "UPPER_RIVER_STRIP"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_river_strip"
+   ],
+   "image": null,
+   "faces": 179
+  },
+  {
+   "name": "PLATE_pool",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 10.65,
+   "collections": [
+    "POOL_SURFACE"
+   ],
+   "mods": [
+    [
+     "ViewRelief",
+     "NODES",
+     "SKY_ViewRelief"
+    ]
+   ],
+   "materials": [
+    "WATER_pool"
+   ],
+   "image": null,
+   "faces": 4076
+  },
+  {
+   "name": "FOAM_cascade_foot",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 10.47,
+   "collections": [
+    "FOAM"
+   ],
+   "mods": [],
+   "materials": [
+    "WATER_foot_foam"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "SPRAY_cascade",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 10.46,
+   "collections": [
+    "SPRAY"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_SPRAY_cascade"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "SPRAY_cascade_lip",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 10.46,
+   "collections": [
+    "SPRAY"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_SPRAY_cascade_lip"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "SPRAY_right",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.0,
+   "collections": [
+    "SPRAY"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_SPRAY_right"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "SPRAY_centre",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.1,
+   "collections": [
+    "SPRAY"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_SPRAY_centre"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "SPRAY_broken",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 390.2,
+   "collections": [
+    "SPRAY"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_SPRAY_broken"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "MIST_right",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 389.0,
+   "collections": [
+    "MIST"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_MIST_right"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "MIST_centre",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 389.1,
+   "collections": [
+    "MIST"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_MIST_centre"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "MIST_left",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 389.2,
+   "collections": [
+    "MIST"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_MIST_left"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "MIST_cascade",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 10.47,
+   "collections": [
+    "MIST"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "WATER_MIST_cascade"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "CAUSTICS_waterline",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 8.0,
+   "collections": [
+    "CAUSTICS"
+   ],
+   "mods": [],
+   "materials": [
+    "WATER_caustics"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_HAZE_mountain",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 1340.0,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "ATM_HAZE_mountain"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_HAZE_islands",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 800.0,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "ATM_HAZE_islands"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_FOG_valley",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 386.0,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "ATM_FOG_valley"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_FOG_bank",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 14.0,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "ATM_FOG_bank"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_FOG_falls",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 385.0,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "ATM_FOG_falls"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_Sunrays",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 5.4,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "ATM_Sunrays"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "ATM_Motes",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 5.6,
+   "collections": [
+    "ATMOSPHERE_SYSTEM"
+   ],
+   "mods": [
+    [
+     "Particles",
+     "NODES",
+     "ATM_Motes"
+    ]
+   ],
+   "materials": [],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_kettle",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 255.0,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_kettle"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_passage",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 660.0,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_passage"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_cliff",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 200.0,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_cliff"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_white_flower",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 6.03,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_white_flower"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_purple_flower",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 6.02,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_purple_flower"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_open_water",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 6.01,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_open_water"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_slope_high",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 18.0,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_slope_high"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "LIFE_slope_low",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 17.9,
+   "collections": [
+    "WILDLIFE_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "LIFE_slope_low"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_arch",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 395.0,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_arch"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_bridge",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 396.0,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_bridge"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_meadow",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 395.5,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_meadow"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_river",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 396.5,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_river"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_hill",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 397.0,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_hill"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_garden",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 397.5,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_garden"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_terrace",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 398.0,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_terrace"
+   ],
+   "image": null,
+   "faces": 1
+  },
+  {
+   "name": "FOLK_balcony",
+   "type": "MESH",
+   "rendered": true,
+   "camera": true,
+   "y": 398.5,
+   "collections": [
+    "INHABITANTS_SYSTEM"
+   ],
+   "mods": [],
+   "materials": [
+    "FOLK_balcony"
+   ],
+   "image": null,
+   "faces": 1
+  }
+ ],
+ "materials": {
+  "ATM_FOG_bank": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 3,
+    "GROUP": 2,
+    "MATH": 10,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/atmosphere/fog_near.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "ATM_FOG_falls": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 3,
+    "GROUP": 2,
+    "MATH": 16,
+    "COMBXYZ": 2,
+    "MAP_RANGE": 2,
+    "VECT_MATH": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/atmosphere/fog_near.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "ATM_FOG_valley": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 3,
+    "GROUP": 2,
+    "MATH": 10,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/atmosphere/fog_far.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "ATM_HAZE_islands": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 3,
+    "GROUP": 2,
+    "MATH": 10,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/atmosphere/fog_far.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "ATM_HAZE_mountain": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 3,
+    "GROUP": 2,
+    "MATH": 10,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/atmosphere/fog_far.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "ATM_Motes": {
+   "types": {
+    "ATTRIBUTE": 2,
+    "VECT_MATH": 1,
+    "MATH": 8,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ADD_SHADER": 1
+   },
+   "groups": [
+    "ATM_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "ATM_Sunrays": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 4,
+    "SEPXYZ": 5,
+    "MATH": 55,
+    "GROUP": 3,
+    "COMBXYZ": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ADD_SHADER": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/rays_0.png",
+    "assets/atmosphere/rays_a.png",
+    "assets/atmosphere/rays_b.png",
+    "assets/atmosphere/rays_c.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_arch": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/arch/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_balcony": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/balcony/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_bridge": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/bridge/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_garden": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/garden/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_hill": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/hill/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_meadow": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/meadow/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_river": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/river/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "FOLK_terrace": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 7,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "FOLK_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/inhabitants/seq/terrace/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_cliff": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/cliff/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_kettle": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/kettle/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_open_water": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/open_water/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_passage": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/passage/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_purple_flower": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/purple_flower/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_slope_high": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/slope_high/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_slope_low": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/slope_low/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "LIFE_white_flower": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 2,
+    "SEPXYZ": 1,
+    "MATH": 8,
+    "COMBXYZ": 2,
+    "GROUP": 1,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "ADD_SHADER": 1,
+    "OUTPUT_MATERIAL": 1
+   },
+   "groups": [
+    "LIFE_Controls"
+   ],
+   "images": [
+    "assets/atmosphere/air.png",
+    "assets/world_balance/seq/white_flower/0001.exr"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_bank": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 4,
+    "VECT_MATH": 8,
+    "COMBXYZ": 4,
+    "GROUP": 8,
+    "MIX": 1,
+    "TEX_IMAGE": 2,
+    "MATH": 4
+   },
+   "groups": [
+    "ATM_CloudShade",
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Fine_bank",
+    "VEG_Glow",
+    "VEG_LeafLight",
+    "VEG_Move_bank"
+   ],
+   "images": [
+    "assets/materials/surface/bank.png",
+    "assets/vegetation/bank_tilt.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_castle_ruins": {
+   "types": {
+    "TEX_IMAGE": 2,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 4,
+    "COMBXYZ": 3,
+    "GROUP": 3,
+    "MIX": 1
+   },
+   "groups": [
+    "ATM_CloudShade",
+    "LIGHT_Relight",
+    "SKY_Strength"
+   ],
+   "images": [
+    "assets/layers/06_castle_ruins.png",
+    "assets/materials/surface/castle_ruins.png"
+   ],
+   "method": "BLENDED",
+   "users": 2
+  },
+  "PLATE_cloud_front": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 12,
+    "VECT_MATH": 33,
+    "COMBXYZ": 14,
+    "MATH": 65,
+    "GROUP": 6,
+    "MIX": 1,
+    "TEX_IMAGE": 7,
+    "MAP_RANGE": 2
+   },
+   "groups": [
+    "ATM_Controls",
+    "SKY_Air",
+    "SKY_Strength",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/cloud_move.png",
+    "assets/atmosphere/swirl.png",
+    "assets/layers/08_cloud_front.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_cloud_mid": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 11,
+    "VECT_MATH": 33,
+    "COMBXYZ": 14,
+    "MATH": 64,
+    "GROUP": 6,
+    "MIX": 1,
+    "TEX_IMAGE": 6,
+    "MAP_RANGE": 2
+   },
+   "groups": [
+    "ATM_Controls",
+    "SKY_Air",
+    "SKY_Strength",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/swirl.png",
+    "assets/layers/02_cloud_mid.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_cloud_sea": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 12,
+    "VECT_MATH": 33,
+    "COMBXYZ": 14,
+    "MATH": 65,
+    "GROUP": 6,
+    "MIX": 1,
+    "TEX_IMAGE": 7,
+    "MAP_RANGE": 2
+   },
+   "groups": [
+    "ATM_Controls",
+    "SKY_Air",
+    "SKY_Strength",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/cloud_move.png",
+    "assets/atmosphere/swirl.png",
+    "assets/layers/04_cloud_sea.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_far_lands": {
+   "types": {
+    "TEX_IMAGE": 2,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 4,
+    "COMBXYZ": 3,
+    "GROUP": 3,
+    "MIX": 1
+   },
+   "groups": [
+    "ATM_CloudShade",
+    "LIGHT_Relight",
+    "SKY_Strength"
+   ],
+   "images": [
+    "assets/layers/03_far_lands.png",
+    "assets/materials/surface/far_lands.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_front_boulders": {
+   "types": {
+    "TEX_IMAGE": 2,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 2,
+    "VECT_MATH": 3,
+    "COMBXYZ": 2,
+    "GROUP": 2,
+    "MIX": 1
+   },
+   "groups": [
+    "LIGHT_Relight",
+    "SKY_Strength"
+   ],
+   "images": [
+    "assets/layers/18_front_boulders.png",
+    "assets/materials/surface/front_boulders.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_lily_pads": {
+   "types": {
+    "TEX_IMAGE": 2,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 1,
+    "VECT_MATH": 2,
+    "COMBXYZ": 1,
+    "GROUP": 1,
+    "MIX": 1
+   },
+   "groups": [
+    "SKY_Strength"
+   ],
+   "images": [
+    "assets/layers/13_lily_pads.png",
+    "assets/materials/surface/lily_pads.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_mountain": {
+   "types": {
+    "TEX_IMAGE": 2,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 4,
+    "COMBXYZ": 3,
+    "GROUP": 3,
+    "MIX": 1
+   },
+   "groups": [
+    "ATM_CloudShade",
+    "LIGHT_Relight",
+    "SKY_Strength"
+   ],
+   "images": [
+    "assets/layers/01_mountain.png",
+    "assets/materials/surface/mountain.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_near_flowers": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "GROUP": 7,
+    "MIX": 1,
+    "TEX_IMAGE": 2,
+    "MATH": 4
+   },
+   "groups": [
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Fine_near_flowers",
+    "VEG_Glow",
+    "VEG_LeafLight",
+    "VEG_Move_near_flowers"
+   ],
+   "images": [
+    "assets/materials/surface/near_flowers.png",
+    "assets/vegetation/near_flowers_tilt.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_plateau": {
+   "types": {
+    "TEX_IMAGE": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 4,
+    "VECT_MATH": 5,
+    "COMBXYZ": 3,
+    "GROUP": 5,
+    "MIX": 1,
+    "MATH": 4
+   },
+   "groups": [
+    "ATM_CloudShade",
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Wind"
+   ],
+   "images": [
+    "assets/layers/05_plateau.png",
+    "assets/materials/surface/plateau.png",
+    "assets/vegetation/far_and_glow.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_pool_rim": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 6,
+    "COMBXYZ": 3,
+    "GROUP": 6,
+    "MIX": 1,
+    "TEX_IMAGE": 2,
+    "MATH": 3
+   },
+   "groups": [
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Fine_pool_rim",
+    "VEG_LeafLight",
+    "VEG_Move_pool_rim"
+   ],
+   "images": [
+    "assets/materials/surface/pool_rim.png",
+    "assets/vegetation/pool_rim_tilt.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_ruins_near": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 4,
+    "VECT_MATH": 7,
+    "COMBXYZ": 4,
+    "GROUP": 7,
+    "MIX": 1,
+    "TEX_IMAGE": 2,
+    "MATH": 3
+   },
+   "groups": [
+    "ATM_CloudShade",
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Fine_ruins_near",
+    "VEG_LeafLight",
+    "VEG_Move_ruins_near"
+   ],
+   "images": [
+    "assets/materials/surface/ruins_near.png",
+    "assets/vegetation/ruins_near_tilt.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_shrub": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 6,
+    "COMBXYZ": 3,
+    "GROUP": 6,
+    "MIX": 1,
+    "TEX_IMAGE": 2,
+    "MATH": 3
+   },
+   "groups": [
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Fine_shrub",
+    "VEG_LeafLight",
+    "VEG_Move_shrub"
+   ],
+   "images": [
+    "assets/materials/surface/shrub.png",
+    "assets/vegetation/shrub_tilt.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_sky": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 10,
+    "COMBXYZ": 12,
+    "VECT_MATH": 31,
+    "MATH": 61,
+    "GROUP": 4,
+    "TEX_IMAGE": 7,
+    "MAP_RANGE": 2
+   },
+   "groups": [
+    "ATM_Controls",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/cloud_move.png",
+    "assets/atmosphere/swirl.png",
+    "assets/layers/00_sky.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_tree_leaves": {
+   "types": {
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "VECT_MATH": 6,
+    "COMBXYZ": 3,
+    "GROUP": 6,
+    "MIX": 1,
+    "TEX_IMAGE": 2,
+    "MATH": 3
+   },
+   "groups": [
+    "LIGHT_Relight",
+    "SKY_Strength",
+    "VEG_Controls",
+    "VEG_Fine_tree_leaves",
+    "VEG_LeafLight",
+    "VEG_Move_tree_leaves"
+   ],
+   "images": [
+    "assets/materials/surface/tree_leaves.png",
+    "assets/vegetation/tree_leaves_tilt.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PLATE_tree_limbs": {
+   "types": {
+    "TEX_IMAGE": 2,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 2,
+    "VECT_MATH": 3,
+    "COMBXYZ": 2,
+    "GROUP": 2,
+    "MIX": 1
+   },
+   "groups": [
+    "LIGHT_Relight",
+    "SKY_Strength"
+   ],
+   "images": [
+    "assets/layers/16_tree_limbs.png",
+    "assets/materials/surface/tree_limbs.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "PROXY_bank": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 7,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 13,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 8,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_grass",
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_soil",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/10_bank.png",
+    "assets/materials/albedo_bank.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_castle_ruins": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_stone",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/06_castle_ruins.png",
+    "assets/materials/albedo_castle_ruins.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png"
+   ],
+   "method": "DITHERED",
+   "users": 2
+  },
+  "PROXY_far_lands": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 10,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_rock",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/03_far_lands.png",
+    "assets/materials/albedo_far_lands.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_front_boulders": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 13,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 6,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_soil",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/18_front_boulders.png",
+    "assets/materials/albedo_front_boulders.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_lily_pads": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/13_lily_pads.png",
+    "assets/materials/albedo_lily_pads.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_mountain": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 10,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_rock",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/01_mountain.png",
+    "assets/materials/albedo_mountain.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_near_flowers": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/19_near_flowers.png",
+    "assets/materials/albedo_near_flowers.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_plateau": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 7,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 12,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_grass",
+    "MAT_rock",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/05_plateau.png",
+    "assets/materials/albedo_plateau.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_pool": {
+   "types": {
+    "TEX_IMAGE": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 1,
+    "VECT_MATH": 1,
+    "COMBXYZ": 1,
+    "MATH": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [],
+   "images": [
+    "assets/masks/region_pool.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_pool_rim": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 13,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 6,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_soil",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/14_pool_rim.png",
+    "assets/materials/albedo_pool_rim.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_ruins_near": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 7,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 12,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 8,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_stone",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/09_ruins_near.png",
+    "assets/materials/albedo_ruins_near.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_shrub": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/15_shrub.png",
+    "assets/materials/albedo_shrub.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_tree_leaves": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/17_tree_leaves.png",
+    "assets/materials/albedo_tree_leaves.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "PROXY_tree_limbs": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_bark",
+    "MAT_moss",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/16_tree_limbs.png",
+    "assets/materials/albedo_tree_limbs.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_bank": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 7,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 13,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 9,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_grass",
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_soil",
+    "SKY_SplatAdd",
+    "VEG_Move_bank"
+   ],
+   "images": [
+    "assets/layers/10_bank.png",
+    "assets/materials/albedo_bank.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_castle": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_stone",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/06_castle_ruins.png",
+    "assets/materials/albedo_castle_ruins.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_far_lands": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 10,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_rock",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/03_far_lands.png",
+    "assets/materials/albedo_far_lands.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_front_boulders": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 13,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 6,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_soil",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/18_front_boulders.png",
+    "assets/materials/albedo_front_boulders.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_lily_pads": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/13_lily_pads.png",
+    "assets/materials/albedo_lily_pads.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_mountain": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 10,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_rock",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/01_mountain.png",
+    "assets/materials/albedo_mountain.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_near_flowers": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 3,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd",
+    "VEG_Move_near_flowers"
+   ],
+   "images": [
+    "assets/layers/19_near_flowers.png",
+    "assets/materials/albedo_near_flowers.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_plateau": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 7,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 12,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_grass",
+    "MAT_rock",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/05_plateau.png",
+    "assets/materials/albedo_plateau.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_pool": {
+   "types": {
+    "TEX_IMAGE": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 1,
+    "VECT_MATH": 1,
+    "COMBXYZ": 1,
+    "MATH": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [],
+   "images": [
+    "assets/masks/region_pool.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_pool_rim": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 13,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 7,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_soil",
+    "SKY_SplatAdd",
+    "VEG_Move_pool_rim"
+   ],
+   "images": [
+    "assets/layers/14_pool_rim.png",
+    "assets/materials/albedo_pool_rim.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_ruins_near": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 7,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 12,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 9,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "MAT_moss",
+    "MAT_rock",
+    "MAT_stone",
+    "SKY_SplatAdd",
+    "VEG_Move_ruins_near"
+   ],
+   "images": [
+    "assets/layers/09_ruins_near.png",
+    "assets/materials/albedo_ruins_near.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_ruins_right": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_moss",
+    "MAT_stone",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/06_castle_ruins.png",
+    "assets/materials/albedo_castle_ruins.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_shrub": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 3,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd",
+    "VEG_Move_shrub"
+   ],
+   "images": [
+    "assets/layers/15_shrub.png",
+    "assets/materials/albedo_shrub.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_tree_leaves": {
+   "types": {
+    "TEX_IMAGE": 4,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 2,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 2,
+    "BSDF_PRINCIPLED": 1,
+    "BSDF_TRANSLUCENT": 1
+   },
+   "groups": [
+    "MAT_leaf",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/17_tree_leaves.png",
+    "assets/materials/albedo_tree_leaves.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_c.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "RIG_tree_limbs": {
+   "types": {
+    "TEX_IMAGE": 5,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 6,
+    "VECT_MATH": 7,
+    "COMBXYZ": 3,
+    "MATH": 11,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "NEW_GEOMETRY": 1,
+    "GROUP": 4,
+    "BSDF_PRINCIPLED": 1
+   },
+   "groups": [
+    "MAT_bark",
+    "MAT_moss",
+    "SKY_SplatAdd"
+   ],
+   "images": [
+    "assets/layers/16_tree_limbs.png",
+    "assets/materials/albedo_tree_limbs.png",
+    "assets/materials/form.png",
+    "assets/materials/splat_a.png",
+    "assets/materials/splat_b.png"
+   ],
+   "method": "DITHERED",
+   "users": 1
+  },
+  "WATER_cascade": {
+   "types": {
+    "TEX_IMAGE": 11,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 9,
+    "VECT_MATH": 12,
+    "COMBXYZ": 10,
+    "MATH": 86,
+    "GROUP": 5,
+    "MAP_RANGE": 2,
+    "MIX": 3
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight",
+    "WATER_TwoPhase",
+    "WATER_Whitewater"
+   ],
+   "images": [
+    "assets/layers/12_cascade.png",
+    "assets/water/base_cascade.png",
+    "assets/water/coords_cascade.png",
+    "assets/water/detail_cascade.png",
+    "assets/water/flow_cascade.png",
+    "assets/water/slope_cascade.png",
+    "assets/water/stream_cascade.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_caustics": {
+   "types": {
+    "UVMAP": 1,
+    "GROUP": 2,
+    "TEX_IMAGE": 4,
+    "SEPXYZ": 4,
+    "MATH": 48,
+    "VECT_MATH": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ADD_SHADER": 1
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls"
+   ],
+   "images": [
+    "assets/source/source.png",
+    "assets/water/caustic_where.png",
+    "assets/water/focus_0.png",
+    "assets/water/focus_1.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_fall_broken": {
+   "types": {
+    "TEX_IMAGE": 11,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 9,
+    "VECT_MATH": 12,
+    "COMBXYZ": 10,
+    "MATH": 86,
+    "GROUP": 5,
+    "MAP_RANGE": 2,
+    "MIX": 3
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight",
+    "WATER_TwoPhase",
+    "WATER_Whitewater"
+   ],
+   "images": [
+    "assets/layers/07_falls.png",
+    "assets/water/base_fall_broken.png",
+    "assets/water/coords_fall_broken.png",
+    "assets/water/detail_fall_broken.png",
+    "assets/water/flow_fall_broken.png",
+    "assets/water/slope_fall_broken.png",
+    "assets/water/stream_fall_broken.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_fall_centre": {
+   "types": {
+    "TEX_IMAGE": 11,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 9,
+    "VECT_MATH": 12,
+    "COMBXYZ": 10,
+    "MATH": 86,
+    "GROUP": 5,
+    "MAP_RANGE": 2,
+    "MIX": 3
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight",
+    "WATER_TwoPhase",
+    "WATER_Whitewater"
+   ],
+   "images": [
+    "assets/layers/07_falls.png",
+    "assets/water/base_fall_centre.png",
+    "assets/water/coords_fall_centre.png",
+    "assets/water/detail_fall_centre.png",
+    "assets/water/flow_fall_centre.png",
+    "assets/water/slope_fall_centre.png",
+    "assets/water/stream_fall_centre.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_fall_far": {
+   "types": {
+    "TEX_IMAGE": 12,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 9,
+    "VECT_MATH": 12,
+    "COMBXYZ": 10,
+    "MATH": 86,
+    "GROUP": 5,
+    "MAP_RANGE": 2,
+    "MIX": 3
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight",
+    "WATER_TwoPhase",
+    "WATER_Whitewater"
+   ],
+   "images": [
+    "assets/geometry/handle_fall_far.png",
+    "assets/layers/03_far_lands.png",
+    "assets/water/base_fall_far.png",
+    "assets/water/coords_fall_far.png",
+    "assets/water/detail_fall_far.png",
+    "assets/water/flow_fall_far.png",
+    "assets/water/slope_fall_far.png",
+    "assets/water/stream_fall_far.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_fall_left": {
+   "types": {
+    "TEX_IMAGE": 11,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 9,
+    "VECT_MATH": 12,
+    "COMBXYZ": 10,
+    "MATH": 86,
+    "GROUP": 5,
+    "MAP_RANGE": 2,
+    "MIX": 3
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight",
+    "WATER_TwoPhase",
+    "WATER_Whitewater"
+   ],
+   "images": [
+    "assets/layers/07_falls.png",
+    "assets/water/base_fall_left.png",
+    "assets/water/coords_fall_left.png",
+    "assets/water/detail_fall_left.png",
+    "assets/water/flow_fall_left.png",
+    "assets/water/slope_fall_left.png",
+    "assets/water/stream_fall_left.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_fall_right": {
+   "types": {
+    "TEX_IMAGE": 11,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 9,
+    "VECT_MATH": 12,
+    "COMBXYZ": 10,
+    "MATH": 86,
+    "GROUP": 5,
+    "MAP_RANGE": 2,
+    "MIX": 3
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight",
+    "WATER_TwoPhase",
+    "WATER_Whitewater"
+   ],
+   "images": [
+    "assets/layers/07_falls.png",
+    "assets/water/base_fall_right.png",
+    "assets/water/coords_fall_right.png",
+    "assets/water/detail_fall_right.png",
+    "assets/water/flow_fall_right.png",
+    "assets/water/slope_fall_right.png",
+    "assets/water/stream_fall_right.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_foot_foam": {
+   "types": {
+    "UVMAP": 1,
+    "TEX_IMAGE": 4,
+    "SEPXYZ": 4,
+    "GROUP": 2,
+    "MATH": 21,
+    "COMBXYZ": 3,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls"
+   ],
+   "images": [
+    "assets/water/foot_coords.png",
+    "assets/water/foot_foam.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_MIST_cascade": {
+   "types": {
+    "ATTRIBUTE": 4,
+    "VECT_MATH": 3,
+    "MATH": 11,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_MIST_centre": {
+   "types": {
+    "ATTRIBUTE": 4,
+    "VECT_MATH": 3,
+    "MATH": 11,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_MIST_left": {
+   "types": {
+    "ATTRIBUTE": 4,
+    "VECT_MATH": 3,
+    "MATH": 11,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_MIST_right": {
+   "types": {
+    "ATTRIBUTE": 4,
+    "VECT_MATH": 3,
+    "MATH": 11,
+    "TEX_NOISE": 1,
+    "COMBXYZ": 1,
+    "MAP_RANGE": 1,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_pool": {
+   "types": {
+    "TEX_IMAGE": 6,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 3,
+    "GROUP": 4,
+    "MATH": 28,
+    "MAP_RANGE": 1
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_PoolLight",
+    "WATER_Ripples"
+   ],
+   "images": [
+    "assets/layers/11_pool.png",
+    "assets/pool_repair/pool_hold.png",
+    "assets/water/pool_cascade.png",
+    "assets/water/pool_light.png",
+    "assets/water/stream_cascade.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_river_strip": {
+   "types": {
+    "TEX_IMAGE": 8,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "MIX_SHADER": 1,
+    "OUTPUT_MATERIAL": 1,
+    "ATTRIBUTE": 1,
+    "SEPXYZ": 5,
+    "VECT_MATH": 8,
+    "COMBXYZ": 6,
+    "GROUP": 3,
+    "MATH": 34,
+    "MIX": 2
+   },
+   "groups": [
+    "WATER_Clock",
+    "WATER_Controls",
+    "WATER_FallLight"
+   ],
+   "images": [
+    "assets/geometry/handle_river_strip.png",
+    "assets/layers/05_plateau.png",
+    "assets/water/base_river_strip.png",
+    "assets/water/coords_river_strip.png",
+    "assets/water/flow_river_strip.png",
+    "assets/water/stream_river_strip.png"
+   ],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_SPRAY_broken": {
+   "types": {
+    "ATTRIBUTE": 2,
+    "VECT_MATH": 1,
+    "MATH": 8,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_SPRAY_cascade": {
+   "types": {
+    "ATTRIBUTE": 2,
+    "VECT_MATH": 1,
+    "MATH": 8,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_SPRAY_cascade_lip": {
+   "types": {
+    "ATTRIBUTE": 2,
+    "VECT_MATH": 1,
+    "MATH": 8,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_SPRAY_centre": {
+   "types": {
+    "ATTRIBUTE": 2,
+    "VECT_MATH": 1,
+    "MATH": 8,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  },
+  "WATER_SPRAY_right": {
+   "types": {
+    "ATTRIBUTE": 2,
+    "VECT_MATH": 1,
+    "MATH": 8,
+    "GROUP": 1,
+    "EMISSION": 1,
+    "BSDF_TRANSPARENT": 1,
+    "OUTPUT_MATERIAL": 1,
+    "MIX_SHADER": 1
+   },
+   "groups": [
+    "WATER_Controls"
+   ],
+   "images": [],
+   "method": "BLENDED",
+   "users": 1
+  }
+ },
+ "groups": {
+  "ATM_Billow": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "GROUP": 5,
+    "VECT_MATH": 40,
+    "MATH": 48,
+    "COMBXYZ": 16,
+    "SEPXYZ": 12,
+    "TEX_IMAGE": 8
+   },
+   "groups": [
+    "ATM_Drift",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/billow.png",
+    "assets/atmosphere/swirl.png"
+   ],
+   "kind": "SHADER",
+   "users": 7
+  },
+  "ATM_CloudShade": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "GROUP": 2,
+    "SEPXYZ": 2,
+    "MATH": 15,
+    "COMBXYZ": 3,
+    "MAP_RANGE": 1,
+    "VECT_MATH": 1
+   },
+   "groups": [
+    "ATM_Billow",
+    "ATM_Controls"
+   ],
+   "images": [],
+   "kind": "SHADER",
+   "users": 6
+  },
+  "ATM_Controls": {
+   "types": {
+    "GROUP_OUTPUT": 1,
+    "VALUE": 9
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 12
+  },
+  "ATM_Drift": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "MATH": 17,
+    "VECT_MATH": 6,
+    "COMBXYZ": 1,
+    "TEX_IMAGE": 1,
+    "SEPXYZ": 1,
+    "GROUP": 1
+   },
+   "groups": [
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/atmosphere/swirl.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "ATM_Motes": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "CINE_Controls": {
+   "types": {
+    "GROUP_OUTPUT": 1,
+    "VALUE": 6
+   },
+   "groups": [],
+   "images": [],
+   "kind": "COMPOSITING",
+   "users": 1
+  },
+  "CINE_Finish": {
+   "types": {
+    "GROUP": 1,
+    "R_LAYERS": 1,
+    "IMAGE": 7,
+    "SEPXYZ": 6,
+    "SCALE": 2,
+    "VECT_MATH": 51,
+    "MATH": 82,
+    "MAP_RANGE": 13,
+    "BLUR": 2,
+    "COMBXYZ": 1,
+    "GROUP_OUTPUT": 1
+   },
+   "groups": [
+    "CINE_Controls"
+   ],
+   "images": [
+    "assets/cinema_final/gain.exr",
+    "assets/cinema_final/haze.exr",
+    "assets/cinema_final/keep.exr",
+    "assets/cinema_final/mask_a.exr",
+    "assets/cinema_final/mask_b.exr",
+    "assets/cinema_final/moving_a/0001.exr",
+    "assets/cinema_final/moving_b/0001.exr"
+   ],
+   "kind": "COMPOSITING",
+   "users": 1
+  },
+  "FOLK_Controls": {
+   "types": {
+    "VALUE": 1,
+    "GROUP_OUTPUT": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 8
+  },
+  "LIFE_Controls": {
+   "types": {
+    "GROUP_OUTPUT": 1,
+    "VALUE": 3
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 8
+  },
+  "LIGHT_Controls": {
+   "types": {
+    "GROUP_OUTPUT": 1,
+    "VALUE": 3
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "LIGHT_Relight": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "GROUP": 2,
+    "MATH": 43,
+    "TEX_IMAGE": 4,
+    "SEPXYZ": 4,
+    "VECT_MATH": 5
+   },
+   "groups": [
+    "LIGHT_Controls",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/lighting/fixed.png",
+    "assets/lighting/move_a.png",
+    "assets/lighting/move_b.png",
+    "assets/lighting/move_c.png"
+   ],
+   "kind": "SHADER",
+   "users": 12
+  },
+  "MAT_bark": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "MAT_grass": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 4
+  },
+  "MAT_leaf": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 10
+  },
+  "MAT_moss": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 13
+  },
+  "MAT_rock": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 14
+  },
+  "MAT_soil": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 6
+  },
+  "MAT_stone": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 3,
+    "TEX_NOISE": 1,
+    "MAP_RANGE": 1,
+    "MIX": 1,
+    "MATH": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 5
+  },
+  "SKY_Air": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 8,
+    "TEX_NOISE": 2,
+    "MAP_RANGE": 1,
+    "MATH": 6
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 3
+  },
+  "SKY_SplatAdd": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "MATH": 6,
+    "VECT_MATH": 4
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 54
+  },
+  "SKY_Strength": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VALUE": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 16
+  },
+  "SKY_ViewRelief": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "INPUT_ATTRIBUTE": 1,
+    "IMAGE_TEXTURE": 1,
+    "SEPARATE_COLOR": 1,
+    "MATH": 14,
+    "OBJECT_INFO": 1,
+    "POSITION": 1,
+    "VECT_MATH": 3,
+    "SET_POSITION": 1,
+    "SEPXYZ": 1,
+    "COMBXYZ": 1,
+    "STORE_NAMED_ATTRIBUTE": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 56
+  },
+  "VEG_Controls": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VALUE": 11,
+    "MATH": 10
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 7
+  },
+  "VEG_Fine_bank": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 1,
+    "MATH": 46,
+    "TEX_IMAGE": 4,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/bank_paint.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Fine_near_flowers": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 1,
+    "MATH": 46,
+    "TEX_IMAGE": 4,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/near_flowers_paint.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Fine_pool_rim": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 1,
+    "MATH": 46,
+    "TEX_IMAGE": 4,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/pool_rim_paint.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Fine_ruins_near": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 1,
+    "MATH": 46,
+    "TEX_IMAGE": 4,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/ruins_near_paint.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Fine_shrub": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 1,
+    "MATH": 46,
+    "TEX_IMAGE": 4,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/shrub_paint.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Fine_tree_leaves": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 1,
+    "MATH": 46,
+    "TEX_IMAGE": 4,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/tree_leaves_paint.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Glow": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "TEX_IMAGE": 1,
+    "SEPXYZ": 1,
+    "VECT_MATH": 9,
+    "MATH": 5
+   },
+   "groups": [],
+   "images": [
+    "assets/vegetation/far_and_glow.png"
+   ],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "VEG_LeafLight": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 3,
+    "MATH": 8,
+    "COMBXYZ": 4,
+    "VECT_MATH": 9,
+    "BSDF_PRINCIPLED": 2,
+    "BSDF_TRANSLUCENT": 2,
+    "MIX_SHADER": 2,
+    "SHADERTORGB": 2,
+    "MIX": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 6
+  },
+  "VEG_Move_bank": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 10,
+    "MATH": 133,
+    "COMBXYZ": 4,
+    "GROUP": 2,
+    "TEX_IMAGE": 8,
+    "VECT_MATH": 8
+   },
+   "groups": [
+    "VEG_Wind",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/vegetation/bank_1.png",
+    "assets/vegetation/bank_12.png",
+    "assets/vegetation/bank_2.png",
+    "assets/vegetation/bank_3.png",
+    "assets/vegetation/bank_4.png",
+    "assets/vegetation/bank_5.png",
+    "assets/vegetation/bank_7.png",
+    "assets/vegetation/bank_9.png"
+   ],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "VEG_Move_near_flowers": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 10,
+    "MATH": 133,
+    "COMBXYZ": 4,
+    "GROUP": 2,
+    "TEX_IMAGE": 8,
+    "VECT_MATH": 8
+   },
+   "groups": [
+    "VEG_Wind",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/vegetation/near_flowers_1.png",
+    "assets/vegetation/near_flowers_12.png",
+    "assets/vegetation/near_flowers_2.png",
+    "assets/vegetation/near_flowers_3.png",
+    "assets/vegetation/near_flowers_4.png",
+    "assets/vegetation/near_flowers_5.png",
+    "assets/vegetation/near_flowers_7.png",
+    "assets/vegetation/near_flowers_9.png"
+   ],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "VEG_Move_pool_rim": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 10,
+    "MATH": 133,
+    "COMBXYZ": 4,
+    "GROUP": 2,
+    "TEX_IMAGE": 8,
+    "VECT_MATH": 8
+   },
+   "groups": [
+    "VEG_Wind",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/vegetation/pool_rim_1.png",
+    "assets/vegetation/pool_rim_12.png",
+    "assets/vegetation/pool_rim_2.png",
+    "assets/vegetation/pool_rim_3.png",
+    "assets/vegetation/pool_rim_4.png",
+    "assets/vegetation/pool_rim_5.png",
+    "assets/vegetation/pool_rim_7.png",
+    "assets/vegetation/pool_rim_9.png"
+   ],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "VEG_Move_ruins_near": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 10,
+    "MATH": 133,
+    "COMBXYZ": 4,
+    "GROUP": 2,
+    "TEX_IMAGE": 8,
+    "VECT_MATH": 8
+   },
+   "groups": [
+    "VEG_Wind",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/vegetation/ruins_near_1.png",
+    "assets/vegetation/ruins_near_12.png",
+    "assets/vegetation/ruins_near_2.png",
+    "assets/vegetation/ruins_near_3.png",
+    "assets/vegetation/ruins_near_4.png",
+    "assets/vegetation/ruins_near_5.png",
+    "assets/vegetation/ruins_near_7.png",
+    "assets/vegetation/ruins_near_9.png"
+   ],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "VEG_Move_shrub": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 10,
+    "MATH": 133,
+    "COMBXYZ": 4,
+    "GROUP": 2,
+    "TEX_IMAGE": 8,
+    "VECT_MATH": 8
+   },
+   "groups": [
+    "VEG_Wind",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/vegetation/shrub_1.png",
+    "assets/vegetation/shrub_12.png",
+    "assets/vegetation/shrub_2.png",
+    "assets/vegetation/shrub_3.png",
+    "assets/vegetation/shrub_4.png",
+    "assets/vegetation/shrub_5.png",
+    "assets/vegetation/shrub_7.png",
+    "assets/vegetation/shrub_9.png"
+   ],
+   "kind": "SHADER",
+   "users": 2
+  },
+  "VEG_Move_tree_leaves": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "SEPXYZ": 6,
+    "MATH": 73,
+    "COMBXYZ": 3,
+    "GROUP": 2,
+    "TEX_IMAGE": 4,
+    "VECT_MATH": 6
+   },
+   "groups": [
+    "VEG_Wind",
+    "WATER_Clock"
+   ],
+   "images": [
+    "assets/vegetation/tree_leaves_12.png",
+    "assets/vegetation/tree_leaves_5.png",
+    "assets/vegetation/tree_leaves_7.png",
+    "assets/vegetation/tree_leaves_9.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "VEG_Tubes": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "MESH_TO_CURVE": 1,
+    "CURVE_PRIMITIVE_CIRCLE": 1,
+    "CURVE_TO_MESH": 1,
+    "INPUT_ATTRIBUTE": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "VEG_Wind": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "GROUP": 1,
+    "SEPXYZ": 1,
+    "MATH": 55
+   },
+   "groups": [
+    "WATER_Clock"
+   ],
+   "images": [],
+   "kind": "SHADER",
+   "users": 7
+  },
+  "VEG_WindBranches": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "INPUT_ATTRIBUTE": 1,
+    "SEPXYZ": 3,
+    "MATH": 78,
+    "COMBXYZ": 2,
+    "INPUT_SCENE_TIME": 1,
+    "IMAGE_TEXTURE": 4,
+    "SEPARATE_COLOR": 4,
+    "OBJECT_INFO": 1,
+    "POSITION": 1,
+    "SET_POSITION": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 7
+  },
+  "WATER_Clock": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VALUE": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 36
+  },
+  "WATER_Controls": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VALUE": 16
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 19
+  },
+  "WATER_FallLight": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "VECT_MATH": 4,
+    "BSDF_PRINCIPLED": 2,
+    "SHADERTORGB": 2,
+    "MATH": 6
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 7
+  },
+  "WATER_MIST_cascade": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_MIST_centre": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_MIST_left": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_MIST_right": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_PoolLight": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "MATH": 12,
+    "COMBXYZ": 1,
+    "VECT_MATH": 3,
+    "BSDF_PRINCIPLED": 2,
+    "SHADERTORGB": 2
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "WATER_Ripples": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "TEX_IMAGE": 8,
+    "SEPXYZ": 8,
+    "MATH": 156
+   },
+   "groups": [],
+   "images": [
+    "assets/water/waves_04.png",
+    "assets/water/waves_05.png",
+    "assets/water/waves_06.png",
+    "assets/water/waves_07.png",
+    "assets/water/waves_09.png",
+    "assets/water/waves_11.png",
+    "assets/water/waves_13.png",
+    "assets/water/waves_16.png"
+   ],
+   "kind": "SHADER",
+   "users": 1
+  },
+  "WATER_SPRAY_broken": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_SPRAY_cascade": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_SPRAY_cascade_lip": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_SPRAY_centre": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_SPRAY_right": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "DISTRIBUTE_POINTS_ON_FACES": 1,
+    "INPUT_SCENE_TIME": 1,
+    "MATH": 44,
+    "RANDOM_VALUE": 8,
+    "COMBXYZ": 2,
+    "SET_POSITION": 1,
+    "STORE_NAMED_ATTRIBUTE": 4,
+    "MESH_PRIMITIVE_GRID": 1,
+    "POSITION": 1,
+    "INSTANCE_ON_POINTS": 1,
+    "REALIZE_INSTANCES": 1,
+    "SET_MATERIAL": 1
+   },
+   "groups": [],
+   "images": [],
+   "kind": "GEOMETRY",
+   "users": 1
+  },
+  "WATER_TwoPhase": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "MATH": 19
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 6
+  },
+  "WATER_Whitewater": {
+   "types": {
+    "GROUP_INPUT": 1,
+    "GROUP_OUTPUT": 1,
+    "MAP_RANGE": 1,
+    "MATH": 9
+   },
+   "groups": [],
+   "images": [],
+   "kind": "SHADER",
+   "users": 6
+  }
+ },
+ "images": [
+  {
+   "name": "0001.exr",
+   "path": "assets/cinema_final/moving_a/0001.exr",
+   "size": [
+    418,
+    236
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "0001.exr.001",
+   "path": "assets/cinema_final/moving_b/0001.exr",
+   "size": [
+    418,
+    236
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "00_sky.png",
+   "path": "assets/layers/00_sky.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "01_mountain.png",
+   "path": "assets/layers/01_mountain.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "02_cloud_mid.png",
+   "path": "assets/layers/02_cloud_mid.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "03_far_lands.png",
+   "path": "assets/layers/03_far_lands.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "04_cloud_sea.png",
+   "path": "assets/layers/04_cloud_sea.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "05_plateau.png",
+   "path": "assets/layers/05_plateau.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "06_castle_ruins.png",
+   "path": "assets/layers/06_castle_ruins.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "07_falls.png",
+   "path": "assets/layers/07_falls.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "08_cloud_front.png",
+   "path": "assets/layers/08_cloud_front.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "09_ruins_near.png",
+   "path": "assets/layers/09_ruins_near.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "10_bank.png",
+   "path": "assets/layers/10_bank.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "11_pool.png",
+   "path": "assets/layers/11_pool.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "12_cascade.png",
+   "path": "assets/layers/12_cascade.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "13_lily_pads.png",
+   "path": "assets/layers/13_lily_pads.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "14_pool_rim.png",
+   "path": "assets/layers/14_pool_rim.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "15_shrub.png",
+   "path": "assets/layers/15_shrub.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "16_tree_limbs.png",
+   "path": "assets/layers/16_tree_limbs.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "17_tree_leaves.png",
+   "path": "assets/layers/17_tree_leaves.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "18_front_boulders.png",
+   "path": "assets/layers/18_front_boulders.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "19_near_flowers.png",
+   "path": "assets/layers/19_near_flowers.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "air.png",
+   "path": "assets/atmosphere/air.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_bank.png",
+   "path": "assets/materials/albedo_bank.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_castle_ruins.png",
+   "path": "assets/materials/albedo_castle_ruins.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_far_lands.png",
+   "path": "assets/materials/albedo_far_lands.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_front_boulders.png",
+   "path": "assets/materials/albedo_front_boulders.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_lily_pads.png",
+   "path": "assets/materials/albedo_lily_pads.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_mountain.png",
+   "path": "assets/materials/albedo_mountain.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_near_flowers.png",
+   "path": "assets/materials/albedo_near_flowers.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_plateau.png",
+   "path": "assets/materials/albedo_plateau.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_pool_rim.png",
+   "path": "assets/materials/albedo_pool_rim.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_ruins_near.png",
+   "path": "assets/materials/albedo_ruins_near.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_shrub.png",
+   "path": "assets/materials/albedo_shrub.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_tree_leaves.png",
+   "path": "assets/materials/albedo_tree_leaves.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "albedo_tree_limbs.png",
+   "path": "assets/materials/albedo_tree_limbs.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "bank.png",
+   "path": "assets/geometry/bank.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank.png.001",
+   "path": "assets/materials/surface/bank.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "bank_1.png",
+   "path": "assets/vegetation/bank_1.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_12.png",
+   "path": "assets/vegetation/bank_12.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_2.png",
+   "path": "assets/vegetation/bank_2.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_3.png",
+   "path": "assets/vegetation/bank_3.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_4.png",
+   "path": "assets/vegetation/bank_4.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_5.png",
+   "path": "assets/vegetation/bank_5.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_7.png",
+   "path": "assets/vegetation/bank_7.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_9.png",
+   "path": "assets/vegetation/bank_9.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "bank_paint.png",
+   "path": "assets/vegetation/bank_paint.png",
+   "size": [
+    2166,
+    1449
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "bank_tilt.png",
+   "path": "assets/vegetation/bank_tilt.png",
+   "size": [
+    722,
+    483
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "base_cascade.png",
+   "path": "assets/water/base_cascade.png",
+   "size": [
+    50,
+    95
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "base_fall_broken.png",
+   "path": "assets/water/base_fall_broken.png",
+   "size": [
+    37,
+    82
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "base_fall_centre.png",
+   "path": "assets/water/base_fall_centre.png",
+   "size": [
+    46,
+    196
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "base_fall_far.png",
+   "path": "assets/water/base_fall_far.png",
+   "size": [
+    64,
+    63
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "base_fall_left.png",
+   "path": "assets/water/base_fall_left.png",
+   "size": [
+    82,
+    130
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "base_fall_right.png",
+   "path": "assets/water/base_fall_right.png",
+   "size": [
+    131,
+    287
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "base_river_strip.png",
+   "path": "assets/water/base_river_strip.png",
+   "size": [
+    159,
+    22
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "billow.png",
+   "path": "assets/atmosphere/billow.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "branch_1.png",
+   "path": "assets/vegetation/branch_1.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "branch_2.png",
+   "path": "assets/vegetation/branch_2.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "branch_3.png",
+   "path": "assets/vegetation/branch_3.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "branch_4.png",
+   "path": "assets/vegetation/branch_4.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "cascade.png",
+   "path": "assets/geometry/cascade.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "castle_ruins.png",
+   "path": "assets/geometry/castle_ruins.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "castle_ruins.png.001",
+   "path": "assets/materials/surface/castle_ruins.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "caustic_where.png",
+   "path": "assets/water/caustic_where.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "cloud_front.png",
+   "path": "assets/geometry/cloud_front.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "cloud_mid.png",
+   "path": "assets/geometry/cloud_mid.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "cloud_move.png",
+   "path": "assets/atmosphere/cloud_move.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "cloud_sea.png",
+   "path": "assets/geometry/cloud_sea.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_cascade.png",
+   "path": "assets/water/coords_cascade.png",
+   "size": [
+    50,
+    95
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_fall_broken.png",
+   "path": "assets/water/coords_fall_broken.png",
+   "size": [
+    37,
+    82
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_fall_centre.png",
+   "path": "assets/water/coords_fall_centre.png",
+   "size": [
+    46,
+    196
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_fall_far.png",
+   "path": "assets/water/coords_fall_far.png",
+   "size": [
+    64,
+    63
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_fall_left.png",
+   "path": "assets/water/coords_fall_left.png",
+   "size": [
+    82,
+    130
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_fall_right.png",
+   "path": "assets/water/coords_fall_right.png",
+   "size": [
+    131,
+    287
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "coords_river_strip.png",
+   "path": "assets/water/coords_river_strip.png",
+   "size": [
+    159,
+    22
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "detail_cascade.png",
+   "path": "assets/water/detail_cascade.png",
+   "size": [
+    50,
+    95
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "detail_fall_broken.png",
+   "path": "assets/water/detail_fall_broken.png",
+   "size": [
+    37,
+    82
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "detail_fall_centre.png",
+   "path": "assets/water/detail_fall_centre.png",
+   "size": [
+    46,
+    196
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "detail_fall_far.png",
+   "path": "assets/water/detail_fall_far.png",
+   "size": [
+    64,
+    63
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "detail_fall_left.png",
+   "path": "assets/water/detail_fall_left.png",
+   "size": [
+    82,
+    130
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "detail_fall_right.png",
+   "path": "assets/water/detail_fall_right.png",
+   "size": [
+    131,
+    287
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "falls.png",
+   "path": "assets/geometry/falls.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "far_and_glow.png",
+   "path": "assets/vegetation/far_and_glow.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "far_lands.png",
+   "path": "assets/geometry/far_lands.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "far_lands.png.001",
+   "path": "assets/materials/surface/far_lands.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "fixed.png",
+   "path": "assets/lighting/fixed.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_cascade.png",
+   "path": "assets/water/flow_cascade.png",
+   "size": [
+    50,
+    95
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_fall_broken.png",
+   "path": "assets/water/flow_fall_broken.png",
+   "size": [
+    37,
+    82
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_fall_centre.png",
+   "path": "assets/water/flow_fall_centre.png",
+   "size": [
+    46,
+    196
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_fall_far.png",
+   "path": "assets/water/flow_fall_far.png",
+   "size": [
+    64,
+    63
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_fall_left.png",
+   "path": "assets/water/flow_fall_left.png",
+   "size": [
+    82,
+    130
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_fall_right.png",
+   "path": "assets/water/flow_fall_right.png",
+   "size": [
+    131,
+    287
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "flow_river_strip.png",
+   "path": "assets/water/flow_river_strip.png",
+   "size": [
+    159,
+    22
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "focus_0.png",
+   "path": "assets/water/focus_0.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "focus_1.png",
+   "path": "assets/water/focus_1.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "fog_far.png",
+   "path": "assets/atmosphere/fog_far.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "fog_near.png",
+   "path": "assets/atmosphere/fog_near.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "FOLK_arch",
+   "path": "assets/inhabitants/seq/arch/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_balcony",
+   "path": "assets/inhabitants/seq/balcony/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_bridge",
+   "path": "assets/inhabitants/seq/bridge/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_garden",
+   "path": "assets/inhabitants/seq/garden/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_hill",
+   "path": "assets/inhabitants/seq/hill/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_meadow",
+   "path": "assets/inhabitants/seq/meadow/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_river",
+   "path": "assets/inhabitants/seq/river/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "FOLK_terrace",
+   "path": "assets/inhabitants/seq/terrace/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "foot_coords.png",
+   "path": "assets/water/foot_coords.png",
+   "size": [
+    160,
+    48
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "foot_foam.png",
+   "path": "assets/water/foot_foam.png",
+   "size": [
+    384,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "form.png",
+   "path": "assets/materials/form.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "front_boulders.png",
+   "path": "assets/geometry/front_boulders.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "front_boulders.png.001",
+   "path": "assets/materials/surface/front_boulders.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "gain.exr",
+   "path": "assets/cinema_final/gain.exr",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "handle_fall_far.png",
+   "path": "assets/geometry/handle_fall_far.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "handle_river_strip.png",
+   "path": "assets/geometry/handle_river_strip.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "haze.exr",
+   "path": "assets/cinema_final/haze.exr",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "keep.exr",
+   "path": "assets/cinema_final/keep.exr",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_cliff",
+   "path": "assets/world_balance/seq/cliff/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_kettle",
+   "path": "assets/world_balance/seq/kettle/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_open_water",
+   "path": "assets/world_balance/seq/open_water/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_passage",
+   "path": "assets/world_balance/seq/passage/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_purple_flower",
+   "path": "assets/world_balance/seq/purple_flower/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_slope_high",
+   "path": "assets/world_balance/seq/slope_high/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_slope_low",
+   "path": "assets/world_balance/seq/slope_low/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "LIFE_white_flower",
+   "path": "assets/world_balance/seq/white_flower/0001.exr",
+   "size": [
+    0,
+    0
+   ],
+   "source": "SEQUENCE",
+   "files": 150,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "lily_pads.png",
+   "path": "assets/geometry/lily_pads.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "lily_pads.png.001",
+   "path": "assets/materials/surface/lily_pads.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "mask_a.exr",
+   "path": "assets/cinema_final/mask_a.exr",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "mask_b.exr",
+   "path": "assets/cinema_final/mask_b.exr",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Linear Rec.709"
+  },
+  {
+   "name": "mountain.png",
+   "path": "assets/geometry/mountain.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "mountain.png.001",
+   "path": "assets/materials/surface/mountain.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "move_a.png",
+   "path": "assets/lighting/move_a.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "move_b.png",
+   "path": "assets/lighting/move_b.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "move_c.png",
+   "path": "assets/lighting/move_c.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers.png",
+   "path": "assets/geometry/near_flowers.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers.png.001",
+   "path": "assets/materials/surface/near_flowers.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "near_flowers_1.png",
+   "path": "assets/vegetation/near_flowers_1.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_12.png",
+   "path": "assets/vegetation/near_flowers_12.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_2.png",
+   "path": "assets/vegetation/near_flowers_2.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_3.png",
+   "path": "assets/vegetation/near_flowers_3.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_4.png",
+   "path": "assets/vegetation/near_flowers_4.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_5.png",
+   "path": "assets/vegetation/near_flowers_5.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_7.png",
+   "path": "assets/vegetation/near_flowers_7.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_9.png",
+   "path": "assets/vegetation/near_flowers_9.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "near_flowers_paint.png",
+   "path": "assets/vegetation/near_flowers_paint.png",
+   "size": [
+    1236,
+    549
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "near_flowers_tilt.png",
+   "path": "assets/vegetation/near_flowers_tilt.png",
+   "size": [
+    412,
+    183
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "plateau.png",
+   "path": "assets/geometry/plateau.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "plateau.png.001",
+   "path": "assets/materials/surface/plateau.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "pool.png",
+   "path": "assets/geometry/pool.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_cascade.png",
+   "path": "assets/water/pool_cascade.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_hold.png",
+   "path": "assets/pool_repair/pool_hold.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_light.png",
+   "path": "assets/water/pool_light.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim.png",
+   "path": "assets/geometry/pool_rim.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim.png.001",
+   "path": "assets/materials/surface/pool_rim.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "pool_rim_1.png",
+   "path": "assets/vegetation/pool_rim_1.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_12.png",
+   "path": "assets/vegetation/pool_rim_12.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_2.png",
+   "path": "assets/vegetation/pool_rim_2.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_3.png",
+   "path": "assets/vegetation/pool_rim_3.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_4.png",
+   "path": "assets/vegetation/pool_rim_4.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_5.png",
+   "path": "assets/vegetation/pool_rim_5.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_7.png",
+   "path": "assets/vegetation/pool_rim_7.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_9.png",
+   "path": "assets/vegetation/pool_rim_9.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "pool_rim_paint.png",
+   "path": "assets/vegetation/pool_rim_paint.png",
+   "size": [
+    2832,
+    696
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "pool_rim_tilt.png",
+   "path": "assets/vegetation/pool_rim_tilt.png",
+   "size": [
+    944,
+    232
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "rays_0.png",
+   "path": "assets/atmosphere/rays_0.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "rays_a.png",
+   "path": "assets/atmosphere/rays_a.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "rays_b.png",
+   "path": "assets/atmosphere/rays_b.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "rays_c.png",
+   "path": "assets/atmosphere/rays_c.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "region_pool.png",
+   "path": "assets/masks/region_pool.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near.png",
+   "path": "assets/geometry/ruins_near.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near.png.001",
+   "path": "assets/materials/surface/ruins_near.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "ruins_near_1.png",
+   "path": "assets/vegetation/ruins_near_1.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_12.png",
+   "path": "assets/vegetation/ruins_near_12.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_2.png",
+   "path": "assets/vegetation/ruins_near_2.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_3.png",
+   "path": "assets/vegetation/ruins_near_3.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_4.png",
+   "path": "assets/vegetation/ruins_near_4.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_5.png",
+   "path": "assets/vegetation/ruins_near_5.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_7.png",
+   "path": "assets/vegetation/ruins_near_7.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_9.png",
+   "path": "assets/vegetation/ruins_near_9.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "ruins_near_paint.png",
+   "path": "assets/vegetation/ruins_near_paint.png",
+   "size": [
+    1494,
+    2214
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "ruins_near_tilt.png",
+   "path": "assets/vegetation/ruins_near_tilt.png",
+   "size": [
+    498,
+    738
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub.png",
+   "path": "assets/geometry/shrub.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub.png.001",
+   "path": "assets/materials/surface/shrub.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "shrub_1.png",
+   "path": "assets/vegetation/shrub_1.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_12.png",
+   "path": "assets/vegetation/shrub_12.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_2.png",
+   "path": "assets/vegetation/shrub_2.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_3.png",
+   "path": "assets/vegetation/shrub_3.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_4.png",
+   "path": "assets/vegetation/shrub_4.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_5.png",
+   "path": "assets/vegetation/shrub_5.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_7.png",
+   "path": "assets/vegetation/shrub_7.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_9.png",
+   "path": "assets/vegetation/shrub_9.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "shrub_paint.png",
+   "path": "assets/vegetation/shrub_paint.png",
+   "size": [
+    1188,
+    450
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "shrub_tilt.png",
+   "path": "assets/vegetation/shrub_tilt.png",
+   "size": [
+    396,
+    150
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "sky.png",
+   "path": "assets/geometry/sky.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "slope_cascade.png",
+   "path": "assets/water/slope_cascade.png",
+   "size": [
+    64,
+    1477
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "slope_fall_broken.png",
+   "path": "assets/water/slope_fall_broken.png",
+   "size": [
+    64,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "slope_fall_centre.png",
+   "path": "assets/water/slope_fall_centre.png",
+   "size": [
+    64,
+    719
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "slope_fall_far.png",
+   "path": "assets/water/slope_fall_far.png",
+   "size": [
+    104,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "slope_fall_left.png",
+   "path": "assets/water/slope_fall_left.png",
+   "size": [
+    96,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "slope_fall_right.png",
+   "path": "assets/water/slope_fall_right.png",
+   "size": [
+    222,
+    877
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "source.png",
+   "path": "assets/source/source.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "splat_a.png",
+   "path": "assets/materials/splat_a.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "splat_b.png",
+   "path": "assets/materials/splat_b.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "splat_c.png",
+   "path": "assets/materials/splat_c.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_cascade.png",
+   "path": "assets/water/stream_cascade.png",
+   "size": [
+    64,
+    1477
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_fall_broken.png",
+   "path": "assets/water/stream_fall_broken.png",
+   "size": [
+    64,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_fall_centre.png",
+   "path": "assets/water/stream_fall_centre.png",
+   "size": [
+    64,
+    719
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_fall_far.png",
+   "path": "assets/water/stream_fall_far.png",
+   "size": [
+    104,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_fall_left.png",
+   "path": "assets/water/stream_fall_left.png",
+   "size": [
+    96,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_fall_right.png",
+   "path": "assets/water/stream_fall_right.png",
+   "size": [
+    222,
+    877
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "stream_river_strip.png",
+   "path": "assets/water/stream_river_strip.png",
+   "size": [
+    320,
+    512
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "swirl.png",
+   "path": "assets/atmosphere/swirl.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_leaves.png",
+   "path": "assets/geometry/tree_leaves.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_leaves.png.001",
+   "path": "assets/materials/surface/tree_leaves.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "tree_leaves_12.png",
+   "path": "assets/vegetation/tree_leaves_12.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_leaves_5.png",
+   "path": "assets/vegetation/tree_leaves_5.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_leaves_7.png",
+   "path": "assets/vegetation/tree_leaves_7.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_leaves_9.png",
+   "path": "assets/vegetation/tree_leaves_9.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_leaves_paint.png",
+   "path": "assets/vegetation/tree_leaves_paint.png",
+   "size": [
+    2340,
+    786
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "tree_leaves_tilt.png",
+   "path": "assets/vegetation/tree_leaves_tilt.png",
+   "size": [
+    780,
+    262
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_limbs.png",
+   "path": "assets/geometry/tree_limbs.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "tree_limbs.png.001",
+   "path": "assets/materials/surface/tree_limbs.png",
+   "size": [
+    1672,
+    941
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "sRGB"
+  },
+  {
+   "name": "waves_04.png",
+   "path": "assets/water/waves_04.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_05.png",
+   "path": "assets/water/waves_05.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_06.png",
+   "path": "assets/water/waves_06.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_07.png",
+   "path": "assets/water/waves_07.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_09.png",
+   "path": "assets/water/waves_09.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_11.png",
+   "path": "assets/water/waves_11.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_13.png",
+   "path": "assets/water/waves_13.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  },
+  {
+   "name": "waves_16.png",
+   "path": "assets/water/waves_16.png",
+   "size": [
+    1400,
+    249
+   ],
+   "source": "FILE",
+   "files": 1,
+   "relative": true,
+   "space": "Non-Color"
+  }
+ ],
+ "missing": [],
+ "drivers": 1,
+ "bad_drivers": [],
+ "lights": [
+  {
+   "name": "RIG_Sun",
+   "type": "SUN",
+   "energy": 4.0,
+   "angle": 0.015707964077591896
+  },
+  {
+   "name": "SKY_Key",
+   "type": "SUN",
+   "energy": 2.200000047683716,
+   "angle": 0.05235987901687622
+  },
+  {
+   "name": "SKY_Sun",
+   "type": "SUN",
+   "energy": 3.0,
+   "angle": 0.010471975430846214
+  }
+ ]
+}

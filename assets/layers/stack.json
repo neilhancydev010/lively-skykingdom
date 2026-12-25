@@ -1,0 +1,25 @@
+{
+ "space": "1672x941, sRGB-encoded colour, straight alpha, blend in linear light",
+ "back_to_front": [
+  "00_sky.png",
+  "01_mountain.png",
+  "02_cloud_mid.png",
+  "03_far_lands.png",
+  "04_cloud_sea.png",
+  "05_plateau.png",
+  "06_castle_ruins.png",
+  "07_falls.png",
+  "08_cloud_front.png",
+  "09_ruins_near.png",
+  "10_bank.png",
+  "11_pool.png",
+  "12_cascade.png",
+  "13_lily_pads.png",
+  "14_pool_rim.png",
+  "15_shrub.png",
+  "16_tree_limbs.png",
+  "17_tree_leaves.png",
+  "18_front_boulders.png",
+  "19_near_flowers.png"
+ ]
+}

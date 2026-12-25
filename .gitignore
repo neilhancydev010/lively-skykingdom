@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.npy
+renders/
+backups/
+models/
+wallpaper/
+blender/*
+!blender/phase10-final.blend
+assets/cinema/
+assets/wildlife/
+assets/lighting/passes/
